@@ -1,5 +1,5 @@
 {
-  "name": "simple-todo-sample",
+  "name": "supermarket-komil",
   "version": "1.0.0",
   "engines": { "node": ">=20.17.0" },
   "main": "server.js",
